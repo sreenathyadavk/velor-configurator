@@ -8,7 +8,7 @@ export const CREATOR_CONFIG = {
   shortName: "Sreenath",
   initials: "S",
   headerMark: "SREENATH / 26",
-  signature: "S / 2026",
+  signature: "sreenath",
   cornerMark: "S / 2026",
   role: "DESIGN / CREATIVE DEVELOPMENT / FRONTEND",
   technologies: [

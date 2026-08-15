@@ -1,6 +1,0 @@
-{
-  "name": "Casa Aurelia — Private Estate",
-  "description": "A visual showcase for Casa Aurelia, a private contemporary luxury residence on the Amalfi Coast, Italy.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
